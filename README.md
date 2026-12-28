@@ -3,14 +3,10 @@
 </div>
 
 <p align="center">
-  <a href="mailto:22161326@student.hcmute.edu.vn">
-    <img src="https://img.shields.io/badge/Email-22161326%40student.hcmute.edu.vn-0d1524?style=flat-square&logo=gmail&logoColor=22d3ee&labelColor=09111d" alt="Email" />
-  </a>
+  <a href="mailto:22161326@student.hcmute.edu.vn"><img src="https://img.shields.io/badge/Email-22161326%40student.hcmute.edu.vn-0d1524?style=flat-square&logo=gmail&logoColor=22d3ee&labelColor=09111d" alt="Email" /></a>
   <img src="https://img.shields.io/badge/University-HCMUTE-0d1524?style=flat-square&logo=googlescholar&logoColor=10b981&labelColor=09111d" alt="HCMUTE" />
   <img src="https://img.shields.io/badge/Location-Ho%20Chi%20Minh%20City%2C%20VN-0d1524?style=flat-square&logo=googlemaps&logoColor=22d3ee&labelColor=09111d" alt="Location" />
-  <a href="https://a-io-t-electronic-smart-retail.vercel.app">
-    <img src="https://img.shields.io/badge/Live%20Demo-AIoT%20Smart%20Retail-0d1524?style=flat-square&logo=vercel&logoColor=10b981&labelColor=09111d" alt="AIoT Live Demo" />
-  </a>
+  <a href="https://a-io-t-electronic-smart-retail.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-AIoT%20Smart%20Retail-0d1524?style=flat-square&logo=vercel&logoColor=10b981&labelColor=09111d" alt="AIoT Live Demo" /></a>
 </p>
 
 <img src="./assets/section-divider.svg" alt="" width="100%" />
@@ -38,10 +34,11 @@ I am **Nguyen Ngoc Bao Tran**, an **Embedded Systems Engineer** student at **Ho 
   <img src="https://img.shields.io/badge/C-0d1524?style=flat-square&logo=c&logoColor=22d3ee" alt="C" />
   <img src="https://img.shields.io/badge/C++-0d1524?style=flat-square&logo=cplusplus&logoColor=22d3ee" alt="C++" />
   <img src="https://img.shields.io/badge/Python-0d1524?style=flat-square&logo=python&logoColor=10b981" alt="Python" />
-  <img src="https://img.shields.io/badge/Assembly-0d1524?style=flat-square" alt="Assembly" />
+  <img src="https://img.shields.io/badge/ASM-Assembly-0d1524?style=flat-square&labelColor=0f2a3d" alt="Assembly" />
   <img src="https://img.shields.io/badge/Embedded%20Linux-0d1524?style=flat-square&logo=linux&logoColor=10b981" alt="Embedded Linux" />
-  <img src="https://img.shields.io/badge/RTOS-0d1524?style=flat-square&logo=freertos&logoColor=22d3ee" alt="RTOS" />
-  <img src="https://img.shields.io/badge/TCP%2FIP-0d1524?style=flat-square&logo=cisco&logoColor=22d3ee" alt="TCP/IP" />
+  <img src="https://img.shields.io/badge/OS-RTOS-0d1524?style=flat-square&labelColor=0b2e26" alt="RTOS" />
+  <br />
+  <img src="https://img.shields.io/badge/NET-TCP%2FIP-0d1524?style=flat-square&labelColor=0f2a3d" alt="TCP/IP" />
   <img src="https://img.shields.io/badge/BLE-0d1524?style=flat-square&logo=bluetooth&logoColor=38bdf8" alt="BLE" />
   <img src="https://img.shields.io/badge/ESP32-0d1524?style=flat-square&logo=espressif&logoColor=10b981" alt="ESP32" />
   <img src="https://img.shields.io/badge/CMake-0d1524?style=flat-square&logo=cmake&logoColor=22d3ee" alt="CMake" />
