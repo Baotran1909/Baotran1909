@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 198" width="580" height="198" role="img" aria-label="AIoT Electronic Smart Retail">
+  <defs>
+    <linearGradient id="c1bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1322"/>
+      <stop offset="100%" stop-color="#091a24"/>
+    </linearGradient>
+    <linearGradient id="c1bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="578" height="196" rx="12" fill="url(#c1bg)" stroke="#1d3b4d" stroke-width="1.4"/>
+  <rect x="1" y="1" width="578" height="3.5" rx="1.5" fill="url(#c1bar)"/>
+
+  <text x="24" y="34" class="mono" font-size="11" fill="#22d3ee" letter-spacing="1.1">PROJECT 01 · FULL-STACK AIoT</text>
+  <rect x="466" y="17" width="90" height="22" rx="11" fill="#0b2a22" stroke="#10b981" stroke-width="1" stroke-opacity="0.7"/>
+  <circle cx="480" cy="28" r="3" fill="#10b981"/>
+  <text x="518" y="32" class="mono" font-size="10" fill="#6ee7b7" text-anchor="middle">LIVE DEMO</text>
+
+  <text x="24" y="68" class="sans" font-size="20" font-weight="700" fill="#f8fafc">AIoT Electronic Smart Retail</text>
+  <text x="24" y="96" class="sans" font-size="13.5" fill="#94a3b8">End-to-end smart retail platform integrating a React + Vite</text>
+  <text x="24" y="116" class="sans" font-size="13.5" fill="#94a3b8">storefront, Express API, Firebase, and Agentic RAG AI backend.</text>
+
+  <g transform="translate(24, 140)" class="mono" font-size="11">
+    <rect x="0" y="0" width="70" height="24" rx="5" fill="#102536" stroke="#1d445d"/>
+    <text x="35" y="16" fill="#7dd3fc" text-anchor="middle">Python</text>
+    <rect x="78" y="0" width="84" height="24" rx="5" fill="#102536" stroke="#1d445d"/>
+    <text x="120" y="16" fill="#7dd3fc" text-anchor="middle">React/Vite</text>
+    <rect x="170" y="0" width="78" height="24" rx="5" fill="#0d2922" stroke="#155e4a"/>
+    <text x="209" y="16" fill="#6ee7b7" text-anchor="middle">Firebase</text>
+    <rect x="256" y="0" width="96" height="24" rx="5" fill="#0d2922" stroke="#155e4a"/>
+    <text x="304" y="16" fill="#6ee7b7" text-anchor="middle">Agentic RAG</text>
+    <rect x="360" y="0" width="80" height="24" rx="5" fill="#132238" stroke="#254261"/>
+    <text x="400" y="16" fill="#cbd5e1" text-anchor="middle">Express</text>
+  </g>
+
+  <text x="556" y="182" class="mono" font-size="10.5" fill="#22d3ee" text-anchor="end">VIEW REPO →</text>
+</svg>
