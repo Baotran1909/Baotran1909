@@ -19,6 +19,6 @@
   <!-- Oscilloscope digital square-wave + analog sine trace -->
   <path d="M 30 68 L 120 68 L 120 44 L 164 44 L 164 68 L 220 68 L 220 44 L 284 44 L 284 68 L 410 68 C 460 68, 490 36, 540 52 C 590 68, 620 34, 670 50 C 720 66, 760 68, 820 68 L 910 68 L 910 44 L 966 44 L 966 68 L 1030 68 L 1030 44 L 1094 44 L 1094 68 L 1170 68"
         fill="none" stroke="url(#waveGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="600" y="34" class="mono" font-size="12" fill="#94a3b8" text-anchor="middle" letter-spacing="1.2">// ENGINEERED FOR DETERMINISTIC, CONNECTED HARDWARE</text>
-  <text x="600" y="86" class="mono" font-size="10.5" fill="#475569" text-anchor="middle">BAO TRAN · EMBEDDED SYSTEMS · HO CHI MINH CITY, VIETNAM</text>
+  <text x="600" y="34" class="mono" font-size="12" fill="#cbd5e1" text-anchor="middle" letter-spacing="1.2">// ENGINEERED FOR DETERMINISTIC, CONNECTED HARDWARE</text>
+  <text x="600" y="86" class="mono" font-size="10.5" fill="#7a8ca3" text-anchor="middle">BAO TRAN · EMBEDDED SYSTEMS · HO CHI MINH CITY, VIETNAM</text>
 </svg>
